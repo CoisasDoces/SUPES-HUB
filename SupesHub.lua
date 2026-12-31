@@ -61,4 +61,4 @@ button("Fechar painel", 270, function()
     gui:Destroy()
 end)
 
-print("SUPES HUB carregado!")
+
